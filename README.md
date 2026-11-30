@@ -29,7 +29,19 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Repository mit `git clone` auf die VM geholt
 - Bisherige Commits mit `git log` angesehen
 
+## Lektion 10: Änderungen versionieren
+- `git status` zeigt, wo eine Änderungen gerade steckt
+- `git add` legt Änderugnen in den Staging-Bereich
+- `git commit -m "..."` speichert einen Stand mit aussagekräftiger Nachricht
+
+## Lektion 11: Erster Push zu GitHub
+- `git push` überträgt lokale Commits ins GitHub-Repo (origin)
+- Authentifizierung per Fine-grained Token statt Passwort
+- Least Privilege: Token nur für dieses Repo, nur Contents, 30 Tage gültig
 
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
+- [x] Erste Commits lokal erstellen
+- [x] Ersten Push zu GitHub mit Fine-grained Token
+- [ ] Linux-Grundlagen vertiefen: Rechte, Prozesse, Pakete
