@@ -30,8 +30,8 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Bisherige Commits mit `git log` angesehen
 
 ## Lektion 10: Änderungen versionieren
-- `git status` zeigt, wo eine Änderungen gerade steckt
-- `git add` legt Änderugnen in den Staging-Bereich
+- `git status` zeigt, wo eine Änderung gerade steckt
+- `git add` legt Änderungen in den Staging-Bereich
 - `git commit -m "..."` speichert einen Stand mit aussagekräftiger Nachricht
 
 ## Lektion 11: Erster Push zu GitHub
@@ -39,6 +39,33 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Authentifizierung per Fine-grained Token statt Passwort
 - Least Privilege: Token nur für dieses Repo, nur Contents, 30 Tage gültig
 
+## Lektion 12: Dateirechte
+- Rechte mit ls -l lesen: Typ (d/-) und 3 Kästchen (Besitzer, Gruppe, Andere)
+- `chmod` mit Buchstaben (u+x) und Zahlen (r=4, w=2, x=1, z. B. 750, 640)
+- Bei Ordnern heißt x: durch die Tür gehen dürfen
+
+## Lektion 13: Benutzer und Gruppen
+- `adduser` legt Benutzer an, `groupadd` legt Gruppen an
+- `usermod -aG gruppe user`: Benutzer in Gruppen aufnehmen (-a = dazu, nicht ersetzen)
+- `chown besitzer:gruppe`: Besitz eines Ordners ändern (z. B. /srv/buchhaltung) 
+
+## Lektion 14: Prozesse
+- `ps / ps aux` zeigt laufende Programme, jedes mit eigener PID
+- `top` zeigt live, wer wie viel CPU und RAM verbraucht
+- `sleep 300 &` startet im Hintergrund, `kill PID` beendet einen Prozess
+- `PID 1` = systemd, der Chef aller Prozesse
+
+## Lektion 15: Dienste mit systemd
+- `systemctl status / start / stop` zeigt, startet und stoppt einen Dienst (z. B. cron)
+- `systemctl enable / disable` legt fest, ob er beim Hochfahren automatisch startet
+- `stop` ist nicht dasselbe wie `disable`: stop = jetzt aus, disable = beim nächsten Start aus
+
+## Lektion 16: Automatisierung mit cron und Python
+- `crontab -e` öffnet den Terminkalender, `crontab -l` zeigt ihn an
+- 5 Zeitfelder: Minute, Stunde, Tag, Monat, Wochentag (`*` = jede)
+- `#` vor einer Zeile = auskommentiert (Schalter aus)
+- Projekt `sortieren.py`: verschiebt jede Minute alle Dateien von `eingang` nach `archiv`
+- `python3 datei.py` braucht kein x-Recht, weil python3 die Datei nur liest
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
