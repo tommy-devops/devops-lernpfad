@@ -66,6 +66,13 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - `#` vor einer Zeile = auskommentiert (Schalter aus)
 - Projekt `sortieren.py`: verschiebt jede Minute alle Dateien von `eingang` nach `archiv`
 - `python3 datei.py` braucht kein x-Recht, weil python3 die Datei nur liest
+
+## Lektion 17: Überschreibschutz V2
+- `while`-Schleife: wiederholt, solange die Frage mit Ja beantwortet wird
+- `sicherer_name()` sucht den ersten freien Namen: `foto.jpg`, `foto_2.jpg`, `foto_3.jpg` ...
+- Live getestet: keine Datei im Archiv wird mehr überschrieben
+- Git-Workflow: `git status`, `git diff`, `git add`, `git commit`, `git push`
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
