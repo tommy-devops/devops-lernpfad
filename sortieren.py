@@ -13,4 +13,7 @@ def sicherer_name(ziel):
 
 for datei in eingang.iterdir():
     print("Gefunden", datei.name)
-    shutil.move(datei, sicherer_name(archiv / datei.name))
+    try:
+        shutil.move(datei, sicherer_name(archiv / datei.name))
+    except PermissionError:
+        print("Keine Berechtigung, überspringen:", datei.name)
