@@ -73,9 +73,18 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Live getestet: keine Datei im Archiv wird mehr überschrieben
 - Git-Workflow: `git status`, `git diff`, `git add`, `git commit`, `git push`
 
+## Lektion 18: Sicherheitsnetz mit try/except
+- `try:` versucht eine Aktion, `except PermissionError:` fängt den Fehler auf
+- Der Sortierer überspringt gesperrte Dateien und macht mit den anderen weiter
+- Live getestet: Archiv mit `chmod 555` gesperrt, danach mit `chmod 755` wieder freigegeben
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
 - [x] Erste Commits lokal erstellen
 - [x] Ersten Push zu GitHub mit Fine-grained Token
-- [ ] Linux-Grundlagen vertiefen: Rechte, Prozesse, Pakete
+- [x] Linux-Grundlagen vertiefen: Rechte, Prozesse, Pakete
+- [ ] Logging: Sortierer schreibt ein Protokoll
+- [ ] Python venv & pip
+- [ ] Netzwerk & SSH-Absicherung
+- [ ] Docker
