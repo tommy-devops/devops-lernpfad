@@ -78,13 +78,18 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Der Sortierer überspringt gesperrte Dateien und macht mit den anderen weiter
 - Live getestet: Archiv mit `chmod 555` gesperrt, danach mit `chmod 755` wieder freigegeben
 
+## Lektion 19: Logging, der Sortierer führt Tagebuch
+- `logging.basicConfig` richtet die Log-Datei mit Zeitstempel ein
+- `logging.info` für normale Meldungen, `logging.warning` für Probleme
+- Live getestet: gesperrtes Archiv erzeugt WARNING, cron-Läufe sind im Log jede Minute sichtbar
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
 - [x] Erste Commits lokal erstellen
 - [x] Ersten Push zu GitHub mit Fine-grained Token
 - [x] Linux-Grundlagen vertiefen: Rechte, Prozesse, Pakete
-- [ ] Logging: Sortierer schreibt ein Protokoll
+- [x] Logging: Sortierer schreibt ein Protokoll
 - [ ] Python venv & pip
 - [ ] Netzwerk & SSH-Absicherung
 - [ ] Docker
