@@ -84,8 +84,8 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Live getestet: gesperrtes Archiv erzeugt WARNING, cron-Läufe sind im Log jede Minute sichtbar
 
 ## Lektion 20: venv, pip und das erste PDF lesen
-- `python3 -m venv` baut eine eigene Werkzeugksite, `source .../activate` öffnet sie, `deactivate` schließt sie
-- `pip install pypdf` holt ein Paket nur in die Kistem ohne `sudo`
+- `python3 -m venv` baut eine eigene Werkzeugkiste, `source .../activate` öffnet sie, `deactivate` schließt sie
+- `pip install pypdf` holt ein Paket nur in die Kiste ohne `sudo`
 - `pdf_lesen.py` liest den Text einer Test-Rechnung aus
 - Ohne Kiste: `ModuleNotFoundError`. Mit vollem Pfad zum Kisten-Python läuft es auch ohne Aktivieren (wichtig für cron)
 
