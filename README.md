@@ -83,6 +83,12 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - `logging.info` für normale Meldungen, `logging.warning` für Probleme
 - Live getestet: gesperrtes Archiv erzeugt WARNING, cron-Läufe sind im Log jede Minute sichtbar
 
+## Lektion 20: venv, pip und das erste PDF lesen
+- `python3 -m venv` baut eine eigene Werkzeugksite, `source .../activate` öffnet sie, `deactivate` schließt sie
+- `pip install pypdf` holt ein Paket nur in die Kistem ohne `sudo`
+- `pdf_lesen.py` liest den Text einer Test-Rechnung aus
+- Ohne Kiste: `ModuleNotFoundError`. Mit vollem Pfad zum Kisten-Python läuft es auch ohne Aktivieren (wichtig für cron)
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
@@ -90,6 +96,6 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - [x] Ersten Push zu GitHub mit Fine-grained Token
 - [x] Linux-Grundlagen vertiefen: Rechte, Prozesse, Pakete
 - [x] Logging: Sortierer schreibt ein Protokoll
-- [ ] Python venv & pip
+- [x] Python venv & pip
 - [ ] Netzwerk & SSH-Absicherung
 - [ ] Docker
