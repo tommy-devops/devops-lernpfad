@@ -1,6 +1,7 @@
 import shutil
 from pathlib import Path
 import logging
+from pypdf import PdfReader
 
 logging.basicConfig(filename="/home/student/autopilot/sortieren.log", level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
@@ -17,6 +18,9 @@ def sicherer_name(ziel):
 
 for datei in eingang.iterdir():
     logging.info("Gefunden: " +  datei.name)
+    if datei.suffix == ".pdf":
+        text = PdfReader(datei).pages[0].extract_text()
+        logging.info("Inhalt: " + text)
     try:
         shutil.move(datei, sicherer_name(archiv / datei.name))
     except PermissionError:

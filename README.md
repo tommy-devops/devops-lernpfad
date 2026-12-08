@@ -89,6 +89,12 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - `pdf_lesen.py` liest den Text einer Test-Rechnung aus
 - Ohne Kiste: `ModuleNotFoundError`. Mit vollem Pfad zum Kisten-Python läuft es auch ohne Aktivieren (wichtig für cron)
 
+## Lektion 21: Der Autopilot liest PDF-Rechnungen
+- cron startet `sortieren.py` jetzt mit dem Python aus der venv (voller Pfad)
+- `from pypdf import PdfReader` holt die Lesebrille in den Roboter
+- Weiche `if datei.suffix == ".pdf":` liest nur PDFs und schreibt den Text ins Log
+- `=` gibt einen Namen, `==` vergleicht
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
@@ -97,5 +103,6 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - [x] Linux-Grundlagen vertiefen: Rechte, Prozesse, Pakete
 - [x] Logging: Sortierer schreibt ein Protokoll
 - [x] Python venv & pip
+- [x] PDF lesen im Autopiloten
 - [ ] Netzwerk & SSH-Absicherung
 - [ ] Docker
