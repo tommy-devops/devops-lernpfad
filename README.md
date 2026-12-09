@@ -95,6 +95,13 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Weiche `if datei.suffix == ".pdf":` liest nur PDFs und schreibt den Text ins Log
 - `=` gibt einen Namen, `==` vergleicht
 
+## Lektion 22: Der Autopilot fischt den Betrag heraus
+- `text.splitlines()` zerschneidet den PDF-Text in Zeilen (Streifen)
+- `zeile.startswith("Betrag")` findet nur Zeilen, die mit Betrag anfangen
+- `zeile.split()[1]` nimmt das Wort an PLatz 1 (Python zählt ab 0)
+- Ergebnis im Log: `INFO Betrag: 49,00` 
+- Einrückung 8/12/16: die Schleife steckt in PDF-Weiche
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren

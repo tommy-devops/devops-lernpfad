@@ -21,6 +21,9 @@ for datei in eingang.iterdir():
     if datei.suffix == ".pdf":
         text = PdfReader(datei).pages[0].extract_text()
         logging.info("Inhalt: " + text)
+        for zeile in text.splitlines():
+            if zeile.startswith("Betrag"):
+                logging.info("Betrag: " +  zeile.split()[1])
     try:
         shutil.move(datei, sicherer_name(archiv / datei.name))
     except PermissionError:
