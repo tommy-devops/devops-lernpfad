@@ -116,6 +116,13 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Fehlersuche in 3 Schritten: Gateway -> `1.1.1.1` (Internet) -> `github.com` (DNS)
 - Private IPs (10.x, 172.16-31.x, 192.168.x) sind aus dem Internet nicht erreichbar
 
+## Lektion 25: SSH - Fernzugang mit Schlüssel
+- `sudo apt install openssh-server` installiert den SSH-Server (Tür 22)
+- `ssh.socket` weckt den Dienst erst beim ersten Anruf (inactive -> active (running))
+- `ssh student@localhost` meldet sich an, `exit` legt auf
+- `ssh-keygen -t ed25519` erzeugt ein Schlüsselpaar: `.pub` = Schloss (öffentlich), ohne `.pub` = Schlüssel (geheim!)
+- `ssh-copy-id` hängt das Schloss an den Server, danach Anmeldung ohne Passwort
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
@@ -128,7 +135,8 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - [x] Betrag aus PDF-Rechnungen lesen
 - [x] Rechnungen automatisch nach Betrag umbenennen
 - [x] Netzwerk Grundlagen: ip, ping, Gateway, DNS
-- [ ] SSH-Zugang einrichten und absichern
+- [x] SSH-Zugang einrichten und absichern
+- [ ] SSH absichern (Passwort-Login abschalten)
 - [ ] Firewall mit UFW
 - [ ] Backup-Strategie
 - [ ] Docker
