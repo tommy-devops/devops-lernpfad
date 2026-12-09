@@ -103,10 +103,18 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Einrückung 8/12/16: die Schleife steckt in PDF-Weiche
 
 ## Lektion 23: Der Autopilot benennt Rechnungen nach Betrag um
-- `zielname = datein.name` legt für jede Datei einen Namens-Zettel an
+- `zielname = datei.name` legt für jede Datei einen Namens-Zettel an
 - Bei einem Betrag wird er überschrieben: `"rechnung_" + Betrag + ".pdf"`
 - `shutil.move` legt die Datei unter `zielname` ab, der Überschreibschutz bleibt
 - Ergebnis im Archiv: `rechnung_49,00.pdf`
+
+## Lektion 24: Netzwerk-Grundlagen und Fehlersuche
+- `ip a` zeigt die IP-Adresse (Hausnummer): `lo` = 127.0.0.1, `enp0s3` = 10.0.2.15/24
+- `/24` = die ersten 3 Zahlen sind das Netz (Straße)
+- `ip r` zeigt das Gateway (`default via 10.0.2.2`), per DHCP zugeteilt
+- `ping -c 4` prüft, ob ein Ziel antwortet (ICMP, Zeit in ms, ttl)
+- Fehlersuche in 3 Schritten: Gateway -> `1.1.1.1` (Internet) -> `github.com` (DNS)
+- Private IPs (10.x, 172.16-31.x, 192.168.x) sind aus dem Internet nicht erreichbar
 
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
@@ -117,5 +125,10 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - [x] Logging: Sortierer schreibt ein Protokoll
 - [x] Python venv & pip
 - [x] PDF lesen im Autopiloten
-- [ ] Netzwerk & SSH-Absicherung
+- [x] Betrag aus PDF-Rechnungen lesen
+- [x] Rechnungen automatisch nach Betrag umbenennen
+- [x] Netzwerk Grundlagen: ip, ping, Gateway, DNS
+- [ ] SSH-Zugang einrichten und absichern
+- [ ] Firewall mit UFW
+- [ ] Backup-Strategie
 - [ ] Docker
