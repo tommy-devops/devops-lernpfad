@@ -123,6 +123,13 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - `ssh-keygen -t ed25519` erzeugt ein Schlüsselpaar: `.pub` = Schloss (öffentlich), ohne `.pub` = Schlüssel (geheim!)
 - `ssh-copy-id` hängt das Schloss an den Server, danach Anmeldung ohne Passwort
 
+## Lektion 26: Firewall mit UFW
+- `sudo ufw status` zeigt, ob der Pförtner im Dienst ist
+- `sudo ufw allow ssh` erlaubt Tür 22 (TCP), erst erlauben, dann einschalten!
+- `sudo ufw enable` schaltet die Firewall ein (auch nach Neustart)
+- Ports sind weltweite Absprachen: 22 SSH, 80 HTTP, 443 HTTPS, 993 IMAPS
+- Alles, was nicht erlaubt ist, wird abgewiesen
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
@@ -134,9 +141,9 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - [x] PDF lesen im Autopiloten
 - [x] Betrag aus PDF-Rechnungen lesen
 - [x] Rechnungen automatisch nach Betrag umbenennen
-- [x] Netzwerk Grundlagen: ip, ping, Gateway, DNS
-- [x] SSH-Zugang einrichten und absichern
+- [x] Netzwerk-Grundlagen: ip, ping, Gateway, DNS
+- [x] SSH-Zugang mit Schlüssel einrichten
 - [ ] SSH absichern (Passwort-Login abschalten)
-- [ ] Firewall mit UFW
+- [x] Firewall mit UFW
 - [ ] Backup-Strategie
 - [ ] Docker
