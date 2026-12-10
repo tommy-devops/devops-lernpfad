@@ -130,6 +130,14 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Ports sind weltweite Absprachen: 22 SSH, 80 HTTP, 443 HTTPS, 993 IMAPS
 - Alles, was nicht erlaubt ist, wird abgewiesen
 
+## Lektion 27: Backups mit tar und cron
+- Snapshot = Foto der ganzen VM, Backup = Kopie wichtiger Daten an einem anderen Ort
+- 3-2-1-Regel: 3 Kopien, 2 Speicherorte, 1 außer Haus
+- `tar -czf ziel.tar.gz ordner` packt ein Archiv (c = packen, z = komprimieren, f = Dateiname)
+- `tar -tzf` zeigt den Inhalt, `tar -xzf ... -C ordner` packt dort aus (Restora-Test)
+- `rm -r` lösht einen Ordner mit Inhalt (ohne Papierkorb!)
+- cron `0 2 * * *` erstellt jede Nacht um 2 Uhr automatisch ein Backup
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
@@ -145,5 +153,5 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - [x] SSH-Zugang mit Schlüssel einrichten
 - [ ] SSH absichern (Passwort-Login abschalten)
 - [x] Firewall mit UFW
-- [ ] Backup-Strategie
+- [x] Backup-Strategie
 - [ ] Docker
