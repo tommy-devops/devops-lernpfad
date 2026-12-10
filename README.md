@@ -147,6 +147,14 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Exit-Code (0) = Erfolg, jede andere Zahl = Fehler
 - `usermod -aG docker student` + neu anmelden = Docker ohne sudo (Achtung: fast admin-Rechte)
 
+## Lektion 29: Eigenes Dockerfile
+- Dockerfile = Rezeptkarte, heißt genau so (großes D, ohne Endung)
+- `FROM` = Grundlage (z. B. python:3.12-slim), `COPY` = Datei in die Box, `CMD` = Startbefehl
+- `docker build -t name .`, baut ein Image aus dem Dockerfile im aktuellen Ordner
+- `docker run --rm name` startet einen Container und räumt ihn danach automatisch weg
+- Dateien sind ins Image eingebacken: nach Änderungen neu bauen
+- Images bestehen aus Schichten, die Grundlage wird nicht doppelt gespeichert
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
