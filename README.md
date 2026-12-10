@@ -134,9 +134,18 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Snapshot = Foto der ganzen VM, Backup = Kopie wichtiger Daten an einem anderen Ort
 - 3-2-1-Regel: 3 Kopien, 2 Speicherorte, 1 außer Haus
 - `tar -czf ziel.tar.gz ordner` packt ein Archiv (c = packen, z = komprimieren, f = Dateiname)
-- `tar -tzf` zeigt den Inhalt, `tar -xzf ... -C ordner` packt dort aus (Restora-Test)
-- `rm -r` lösht einen Ordner mit Inhalt (ohne Papierkorb!)
+- `tar -tzf` zeigt den Inhalt, `tar -xzf ... -C ordner` packt dort aus (Restore-Test)
+- `rm -r` löscht einen Ordner mit Inhalt (ohne Papierkorb!)
 - cron `0 2 * * *` erstellt jede Nacht um 2 Uhr automatisch ein Backup
+
+## Lektion 28: Docker-Grundlagen
+- Image = Rezept (Bauplan), Container = fertige Lunchbox (laufendes Programm)
+- `sudo apt install docker.io` installiert Docker als Dienst
+- `docker run hello-world` holt das Image vom Docker Hub (pull) und startet einen Container
+- `docker images` zeigt Images, `docker ps -a` zeigt alle Container
+- `docker rm NAME` löscht einen Container, das Image bleibt
+- Exit-Code (0) = Erfolg, jede andere Zahl = Fehler
+- `usermod -aG docker student` + neu anmelden = Docker ohne sudo (Achtung: fast admin-Rechte)
 
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
@@ -154,4 +163,5 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - [ ] SSH absichern (Passwort-Login abschalten)
 - [x] Firewall mit UFW
 - [x] Backup-Strategie
-- [ ] Docker
+- [x] Docker installieren und erste Container
+- [ ] Eigenes Docker-Image für den Autopiloten
