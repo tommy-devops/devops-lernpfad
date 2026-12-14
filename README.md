@@ -155,6 +155,16 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Dateien sind ins Image eingebacken: nach Änderungen neu bauen
 - Images bestehen aus Schichten, die Grundlage wird nicht doppelt gespeichert
 
+## Lektion 30: Autopilot im Docker-Container
+- Bild Restaurantküche : VM = Speisesaal, Container = Küche, Volume = Durchreiche
+- Dockerfile: `FROM`, `COPY requirements.txt`, `RUN pip install -r`, `COPY sortieren.py`, `CMD`
+- `RUN` läuft einmal beim Bauen, `CMD` bei jedem Start
+- 'docker run --rm -v /home/student/autopilot:/home/student/autopilot -e HOME=/home/student autopilot .
+- `-v` = Ordner der VM erscheint in der Box, `-e HOME` = Box sucht nicht in /root
+- `Unterminated quoted string` = Anfürungszeichen nicht geschlossen
+- Ergebnis: Rechnung aus eingang als `rechnung_49,00_2-pdf` im Archiv
+
+
 ## Nächste Schritte
 - [x] GitHub Repository erstellen
 - [x] Git in der VM installieren
@@ -172,4 +182,4 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - [x] Firewall mit UFW
 - [x] Backup-Strategie
 - [x] Docker installieren und erste Container
-- [ ] Eigenes Docker-Image für den Autopiloten
+- [x] Eigenes Docker-Image für den Autopiloten
