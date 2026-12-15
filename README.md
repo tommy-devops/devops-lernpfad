@@ -156,13 +156,19 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Images bestehen aus Schichten, die Grundlage wird nicht doppelt gespeichert
 
 ## Lektion 30: Autopilot im Docker-Container
-- Bild Restaurantküche : VM = Speisesaal, Container = Küche, Volume = Durchreiche
+- Bild Restaurantküche: VM = Speisesaal, Container = Küche, Volume = Durchreiche
 - Dockerfile: `FROM`, `COPY requirements.txt`, `RUN pip install -r`, `COPY sortieren.py`, `CMD`
 - `RUN` läuft einmal beim Bauen, `CMD` bei jedem Start
-- 'docker run --rm -v /home/student/autopilot:/home/student/autopilot -e HOME=/home/student autopilot .
+- `docker run --rm -v /home/student/autopilot:/home/student/autopilot -e HOME=/home/student autopilot`
 - `-v` = Ordner der VM erscheint in der Box, `-e HOME` = Box sucht nicht in /root
-- `Unterminated quoted string` = Anfürungszeichen nicht geschlossen
-- Ergebnis: Rechnung aus eingang als `rechnung_49,00_2-pdf` im Archiv
+- `Unterminated quoted string` = Anführungszeichen nicht geschlossen
+- Ergebnis: Rechnung aus eingang als `rechnung_49,00_2.pdf` im Archiv
+
+## Lektion 31: .dockerignore
+- Bild Umzugskarton: `.dockerignore` = Zettel "bitte nicht einpacken"
+- Inhalt: `venv` (die Box hat eigene Werkzeuge)
+- Punkt am Anfang = versteckte Datei, nur `ls -a` zeigt sie
+- Build-Kontext danach nur 55,81 KB
 
 
 ## Nächste Schritte
