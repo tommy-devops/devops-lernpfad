@@ -170,6 +170,15 @@ Mein Ziel: Wissen und lernen was einen DevOps- und Cloud Engineer ausmacht und w
 - Punkt am Anfang = versteckte Datei, nur `ls -a` zeigt sie
 - Build-Kontext danach nur 55,81 KB
 
+## Lektion 32: Docker Compose
+- Bild Dienstplan an der Küchenwand: einmal aufschreiben, dann kurz starten
+- Installation: `sudo apt install docker-compose-v2`
+- `compose.yaml`: `services`. `build: .`, `volumes`, `environment`
+- YAML: Einrückung mit Leerzeichen, gleiche Stufe = gleich weit
+- Start: `docker compose run --rm autopilot`
+- Image heißt automatisch `autopilot-autopilot` (Ordner-Koch)
+- DNS-Fehler beim Build (`name resolution`) -> VM neu starten
+- Ergebnis: `rechnung_49,00_3.pdf` im Archiv
 
 ## Nächste Schritte
 - [x] GitHub Repository erstellen

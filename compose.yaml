@@ -1,0 +1,7 @@
+services:
+  autopilot:
+    build: .
+    volumes:
+      - /home/student/autopilot:/home/student/autopilot
+    environment:
+      - HOME=/home/student
